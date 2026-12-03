@@ -1,11 +1,2 @@
-# 调试截图(本地验证用,不进版本)
-v6-*.png
-v6b-*.png
-v[0-9]-*.png
-v[0-9][a-z]-*.png
-
-# macOS
 .DS_Store
-
-# 图片处理前的原图备份(用于重做,含敏感信息)
-imgs/_orig/
+Thumbs.db
